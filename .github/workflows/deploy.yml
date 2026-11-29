@@ -44,6 +44,7 @@ jobs:
               raise SystemExit('Faltan archivos del laboratorio: ' + ', '.join(missing))
           for name in assets:
               shutil.copy2(source / name, target / name)
+          shutil.copytree(source / 'identidad', target / 'identidad', dirs_exist_ok=True)
           print(f'Laboratorio publicado con {len(assets)} archivos; lecturas de Quartz conservadas.')
           PY
       - name: Evitar el procesamiento de Jekyll
