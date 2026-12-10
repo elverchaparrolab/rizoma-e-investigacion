@@ -54,7 +54,7 @@ El informe puede organizarse en **mesetas**: capítulos relativamente autónomos
 | Escritura | ¿El mapa y las mesetas muestran el proceso? |
 
 > [!tip] Con inteligencia artificial
-> La IA puede ayudar a visualizar redes de conexiones o a releer el diario buscando recurrencias, pero no puede reconocer un acontecimiento ni decidir qué línea seguir: esa atención es del cartógrafo. Vea la [Ruta de investigación con IA](https://investigium.github.io/ruta-investigacion-ia/).
+> La IA puede ayudar a visualizar redes de conexiones o a releer el diario buscando recurrencias, pero no puede reconocer un acontecimiento ni decidir qué línea seguir: esa atención es del cartógrafo. Vea la [Ruta de investigación+IA](https://investigium.github.io/ruta-investigacion-ia/).
 
 Vea cómo se aplican estas pistas en [[09 Un ejemplo trabajado|un ejemplo trabajado]].
 
